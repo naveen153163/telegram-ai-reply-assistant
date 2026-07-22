@@ -1,5 +1,7 @@
 #  Navee AI Telegram Assistant
 
+My First AI integrated project.
+
 An AI-powered Telegram chatbot built with Python,Groq AI (Llama 3.3),and SQLite.
 
 Nova is capable of remembering conversations, storing long-term user information, and responding intelligently using a Large Language Model.
